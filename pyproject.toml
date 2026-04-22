@@ -1,0 +1,12 @@
+[project]
+name = "jison-local-asr-server"
+version = "0.1.0"
+description = "Standalone local ASR HTTP server based on Qwen3-ASR"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.135.2",
+    "python-multipart==0.0.22",
+    "qwen-asr==0.0.6",
+    "uvicorn[standard]==0.42.0",
+]
